@@ -1,0 +1,11 @@
+version: "3.9"
+
+services:
+  portfolio:
+    build: .
+    container_name: sri-charan-portfolio
+    ports:
+      - "3000:80"
+    environment:
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY}
+    restart: unless-stopped
